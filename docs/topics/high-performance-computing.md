@@ -86,6 +86,7 @@ Large-scale Batch and HPC workloads have demands for data storage and access tha
 - [Azure Managed Lustre](/azure/azure-managed-lustre/amlfs-overview)
 
 For more information comparing Lustre, GlusterFS, and BeeGFS on Azure, review the [Parallel Files Systems on Azure](/archive/blogs/azurecat/azurecat-ebook-parallel-virtual-file-systems-on-microsoft-azure) e-book and the [Lustre on Azure](https://techcommunity.microsoft.com/t5/azurecat/lustre-on-azure/ba-p/1052536) blog.
+For more information on Azure NetApp Files, review the [More EDA Job Sets per Volume ](https://techcommunity.microsoft.com/blog/azurestorageblog/more-eda-job-sets-per-volume-azure-netapp-files-raises-the-performance-bar/4558993) blog.
 
 ### Networking
 
@@ -333,6 +334,7 @@ Run GPU-powered virtual machines in Azure in the same region as the HPC output f
 ## Performance benchmarks
 
 - [Compute benchmarks](/azure/virtual-machines/windows/compute-benchmark-scores)
+- [Storage benchmarks](https://www.spec.org/storage2020/results/res2025q4/storage2020-20250929-00142.html)
 
 ## Other important information
 
