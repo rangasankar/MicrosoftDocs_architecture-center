@@ -353,6 +353,14 @@ Run GPU-powered virtual machines in Azure in the same region as the HPC output f
 
 - Ensure your [vCPU quota](/azure/virtual-machines/linux/quotas) has been increased before attempting to run large-scale workloads.
 
+## Example workload architectures
+
+HPC workloads have different compute, storage, networking,
+and data-access requirements depending on the application.
+The following Azure Architecture Center example workloads
+provide architecture guidance for specific HPC scenarios.
+
+- [Electronic design automation (EDA) on Azure](EDA-AAC-URL): An example architecture for semiconductor design workloads using Azure compute and Azure NetApp Files.
 ## Next steps
 
 For the latest announcements, see the following resources:
