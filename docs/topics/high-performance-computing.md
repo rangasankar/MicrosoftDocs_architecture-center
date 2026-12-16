@@ -152,8 +152,21 @@ First, review the [Options for connecting an on-premises network to Azure](../re
     </li>
 </ul>
 
-Once network connectivity is securely established, you can start using cloud compute resources on-demand with the bursting capabilities of your existing [workload manager](#workload-managers).
+Once network connectivity is securely established, you can start using cloud compute resources on-demand with the bursting capabilities of your existing [workload manager](#workload-managers). 
+</p>
+For hybrid HPC environments, data accessibility can be as important
+as compute scalability. Azure NetApp Files cache volumes enable
+Azure-based compute resources to access datasets stored on supported
+external NetApp ONTAP systems without requiring the entire dataset
+to be copied to Azure. By caching frequently accessed data closer
+to Azure compute resources, cache volumes can reduce repeated WAN
+reads while maintaining the authoritative dataset at its original
+location. This capability can help support cloud-bursting scenarios
+where compute resources scale into Azure while data remains
+on-premises.
 
+For more information, see
+[Understand Azure NetApp Files cache volumes](https://learn.microsoft.com/en-us/azure/azure-netapp-files/cache-volumes).
 ### Marketplace solutions
 
 There are many workload managers offered in the [Azure Marketplace](https://azuremarketplace.microsoft.com/marketplace).
