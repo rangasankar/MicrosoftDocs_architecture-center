@@ -157,7 +157,7 @@ Once network connectivity is securely established, you can start using cloud com
 For hybrid HPC environments, data accessibility can be as important
 as compute scalability. Azure NetApp Files cache volumes enable
 Azure-based compute resources to access datasets stored on supported
-external NetApp ONTAP systems without requiring the entire dataset
+external systems without requiring the entire dataset
 to be copied to Azure. By caching frequently accessed data closer
 to Azure compute resources, cache volumes can reduce repeated WAN
 reads while maintaining the authoritative dataset at its original
